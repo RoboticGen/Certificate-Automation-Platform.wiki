@@ -4,12 +4,12 @@ Welcome to the SRS wiki for the **Certificate Automation Platform**, a web-based
 
 ## Sections
 
-- [1. Introduction](1-Introduction.md)
-- [2. Overall Description](2-Overall-Description.md)
-- [3. External Interface Requirements](3-External-Interface-Requirements.md)
-- [4. System Features](4-System-Features.md)
-- [5. Nonfunctional Requirements](5-Nonfunctional-Requirements.md)
-- [6. Other Requirements](6-Other-Requirements.md)
-- [Appendix A: Glossary](Appendix-A-Glossary.md)
-- [Appendix B: Analysis Models](Appendix-B-Analysis-Models.md)
-- [Appendix C: TBD Items](Appendix-C-TBD.md)
+- [1. Introduction](Introduction)
+- [2. Overall Description](Overall-Description)
+- [3. External Interface Requirements](External-Interface-Requirements)
+- [4. System Features](System-Features)
+- [5. Nonfunctional Requirements](Nonfunctional-Requirements)
+- [6. Other Requirements](Other-Requirements)
+- [Appendix A: Glossary](Appendix-A-Glossary)
+- [Appendix B: Analysis Models](Appendix-B-Analysis-Models)
+- [Appendix C: TBD Items](Appendix-C-TBD)
